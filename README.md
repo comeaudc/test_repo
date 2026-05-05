@@ -12,3 +12,6 @@ To check repo endpoint:
 1.  `git add .` -stages a version to become a commit
 2.  `git commit -m "commit message"` - officially makes the commit
 3.  `git push origin main`
+
+
+Added some changes
