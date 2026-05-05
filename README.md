@@ -11,9 +11,4 @@ To check repo endpoint:
 # Making commits to repo:
 1.  `git add .` -stages a version to become a commit
 2.  `git commit -m "commit message"` - officially makes the commit
-3.  `git push origin main`
-
-
-Added some changes
-Made some more changes
-Made third changes
+3.  `git push origin main -u` - -u one time upstream command for each repo
